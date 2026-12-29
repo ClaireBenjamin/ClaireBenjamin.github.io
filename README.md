@@ -2,7 +2,7 @@
 
 Personal portfolio for ClaireBenjamin, a Computer Science student at GIFT University. The site is built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, GSAP and Lucide React.
 
-**Portfolio:** https://clairebenjamin.github.io/
+**Portfolio:** https://claire-benjamin-github-io-xs6h.vercel.app/
 
 ## Local development
 
